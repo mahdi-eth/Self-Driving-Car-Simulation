@@ -1,11 +1,5 @@
 # Self-Driving Car Simulation
 
-A browser-based simulation training autonomous cars using a genetic algorithm. Cars equipped with neural networks learn to drive through generations of evolution. Sensors provide environmental data for decision-making. Train cars to navigate and complete driving tasks. Reinforcement learning and evolutionary computation combined in an interactive simulation.
-## Features
+A JavaScript simulation of cars controlled by small neural networks. Ray sensors provide distance readings, and the network maps those readings to driving controls. The simulation highlights the leading car and displays its network.
 
-- Genetic algorithm for evolving car driving behavior
-- Neural networks as car "brains" to control driving
-- Simulation of car-environment interaction
-- Evaluation metrics for measuring driving performance
-- Visualization of the neural network
-- Manual saving and discarding of the best performing car's brain
+Open [index.html](index.html) in a browser. Save the leading car's controller with the save button, then reload to run a population based on that controller with random mutations. The discard button clears the saved controller from browser storage.
